@@ -1,0 +1,26 @@
+{
+  "name": "sellone-demo-backend",
+  "version": "1.0.0-demo",
+  "description": "Backend demo do SellOne - sem MongoDB, dados em memória",
+  "main": "server-demo.js",
+  "scripts": {
+    "start": "node server-demo.js",
+    "dev": "nodemon server-demo.js"
+  },
+  "keywords": [
+    "demo",
+    "sellone",
+    "crm"
+  ],
+  "author": "SellOne Team",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
+
+

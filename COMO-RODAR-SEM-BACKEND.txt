@@ -1,0 +1,68 @@
+╔════════════════════════════════════════════════════════════╗
+║     SELLONE - VERSÃO DEMO SEM BACKEND                      ║
+╚════════════════════════════════════════════════════════════╝
+
+✨ IMPORTANTE: Esta versão funciona SEM BACKEND!
+   Todos os dados estão no próprio frontend.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 COMO RODAR:
+
+1. Abra um terminal
+2. Navegue até a pasta: cd demo/frontend
+3. Instale dependências: npm install
+4. Inicie o frontend: npm start
+5. Acesse: http://localhost:3001
+
+OU simplesmente:
+   ▶ Clique duas vezes em: RODAR-DEMO-SEM-BACKEND.bat
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔐 LOGINS DISPONÍVEIS:
+
+   admin@demo.com    →  Administrador
+   joao@demo.com     →  Vendedor
+   maria@demo.com    →  Vendedora
+
+   🔑 Senha: qualquer uma funciona!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 DADOS INCLUÍDOS:
+
+   ✅ 3 usuários
+   ✅ 2 clientes
+   ✅ 2 distribuidores
+   ✅ 4 produtos
+   ✅ 3 propostas
+   ✅ 2 metas
+   ✅ 2 eventos
+   ✅ 2 notificações
+   ✅ 2 avisos
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💾 PERSISTÊNCIA:
+
+   Os dados são salvos no localStorage do navegador.
+   Para resetar: F12 → Console → localStorage.clear()
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚙️ CONFIGURAÇÃO:
+
+   O modo DEMO está ativado em:
+   demo/frontend/src/services/api.ts
+
+   const DEMO_MODE = true;  ← Já está ativo!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📚 MAIS INFORMAÇÕES:
+
+   Veja: demo/README-SEM-BACKEND.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
